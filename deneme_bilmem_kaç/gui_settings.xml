@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<viewsettings>
+    <viewport zoom="100.00" x="500.00" y="400.00" angle="0.00"/>
+    <delay value="100.00"/>
+    <scheme name="standard"/>
+    <show-route-no value="false"/>
+    <show-vehicle-name value="false"/>
+    <show-vehicle-text value="false"/>
+    <show-lane-name value="false"/>
+    <show-edge-name value="false"/>
+    <show-junction-name value="false"/>
+    <background backgroundColor="1.00,1.00,1.00"/>
+    <edges>
+        <edge id="" color="0.00,0.00,0.00" width="2.00"/>
+    </edges>
+    <vehicles>
+        <vehicle color="1.00,0.00,0.00" width="5.00"/>
+    </vehicles>
+</viewsettings>

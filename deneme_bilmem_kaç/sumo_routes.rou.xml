@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    
+    <!-- Vehicle Type -->
+    <vType id="controlled_car" accel="2.6" decel="4.5" sigma="0" length="5" minGap="2.5" maxSpeed="50" color="red" tau="0.5"/>
+    
+    <!-- Route definition -->
+    <route id="main_route" edges="left_to_center center_to_right"/>
+    <route id="vertical_route" edges="bottom_to_center center_to_top"/>
+    
+    <!-- Our controlled vehicle -->
+    <vehicle id="controlled_vehicle" type="controlled_car" route="main_route" depart="0" departPos="100" departSpeed="0" color="1,0,0"/>
+    
+    <!-- Backup vehicles (will be created via TraCI if needed) -->
+    <flow id="backup_controlled" type="controlled_car" route="main_route" begin="1" end="3600" number="1" departPos="random" departSpeed="0"/>
+    
+</routes>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-09-14 20:46:28 by Eclipse SUMO netconvert Version 1.19.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="nodes.nod.xml"/>
+        <edge-files value="edges.edg.xml"/>
+        <connection-files value="connections.con.xml"/>
+    </input>
+
+    <output>
+        <output-file value="sumo_network.net.xml"/>
+    </output>
+
+</configuration>
+-->
+
+<net version="1.16" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,1000.00,800.00" origBoundary="0.00,0.00,1000.00,800.00" projParameter="!"/>
+
+    <edge id=":bottom_0" function="internal">
+        <lane id=":bottom_0_0" index="0" speed="3.65" length="4.67" shape="498.40,0.00 499.20,-1.20 500.00,-1.60 500.80,-1.20 501.60,0.00"/>
+    </edge>
+    <edge id=":center_0" function="internal">
+        <lane id=":center_0_0" index="0" speed="13.89" length="14.40" shape="498.40,407.20 498.40,392.80"/>
+    </edge>
+    <edge id=":center_1" function="internal">
+        <lane id=":center_1_0" index="0" speed="13.89" length="14.40" shape="507.20,401.60 492.80,401.60"/>
+    </edge>
+    <edge id=":center_2" function="internal">
+        <lane id=":center_2_0" index="0" speed="13.89" length="14.40" shape="501.60,392.80 501.60,407.20"/>
+    </edge>
+    <edge id=":center_3" function="internal">
+        <lane id=":center_3_0" index="0" speed="13.89" length="14.40" shape="492.80,398.40 507.20,398.40"/>
+    </edge>
+    <edge id=":left_0" function="internal">
+        <lane id=":left_0_0" index="0" speed="3.65" length="4.67" shape="0.00,401.60 -1.20,400.80 -1.60,400.00 -1.20,399.20 0.00,398.40"/>
+    </edge>
+    <edge id=":right_0" function="internal">
+        <lane id=":right_0_0" index="0" speed="3.65" length="4.67" shape="1000.00,398.40 1001.20,399.20 1001.60,400.00 1001.20,400.80 1000.00,401.60"/>
+    </edge>
+    <edge id=":top_0" function="internal">
+        <lane id=":top_0_0" index="0" speed="3.65" length="4.67" shape="501.60,800.00 500.80,801.20 500.00,801.60 499.20,801.20 498.40,800.00"/>
+    </edge>
+
+    <edge id="bottom_to_center" from="bottom" to="center" priority="1">
+        <lane id="bottom_to_center_0" index="0" speed="13.89" length="392.80" shape="501.60,0.00 501.60,392.80"/>
+    </edge>
+    <edge id="center_to_bottom" from="center" to="bottom" priority="1">
+        <lane id="center_to_bottom_0" index="0" speed="13.89" length="392.80" shape="498.40,392.80 498.40,0.00"/>
+    </edge>
+    <edge id="center_to_left" from="center" to="left" priority="1">
+        <lane id="center_to_left_0" index="0" speed="13.89" length="492.80" shape="492.80,401.60 0.00,401.60"/>
+    </edge>
+    <edge id="center_to_right" from="center" to="right" priority="1">
+        <lane id="center_to_right_0" index="0" speed="13.89" length="492.80" shape="507.20,398.40 1000.00,398.40"/>
+    </edge>
+    <edge id="center_to_top" from="center" to="top" priority="1">
+        <lane id="center_to_top_0" index="0" speed="13.89" length="392.80" shape="501.60,407.20 501.60,800.00"/>
+    </edge>
+    <edge id="left_to_center" from="left" to="center" priority="1">
+        <lane id="left_to_center_0" index="0" speed="13.89" length="492.80" shape="0.00,398.40 492.80,398.40"/>
+    </edge>
+    <edge id="right_to_center" from="right" to="center" priority="1">
+        <lane id="right_to_center_0" index="0" speed="13.89" length="492.80" shape="1000.00,401.60 507.20,401.60"/>
+    </edge>
+    <edge id="top_to_center" from="top" to="center" priority="1">
+        <lane id="top_to_center_0" index="0" speed="13.89" length="392.80" shape="498.40,800.00 498.40,407.20"/>
+    </edge>
+
+    <tlLogic id="center" type="static" programID="0" offset="0">
+        <phase duration="42" state="GrGr"/>
+        <phase duration="3"  state="yryr"/>
+        <phase duration="42" state="rGrG"/>
+        <phase duration="3"  state="ryry"/>
+    </tlLogic>
+
+    <tlLogic id="center" type="static" programID="default" offset="0">
+        <phase duration="42" state="GrGr"/>
+        <phase duration="3"  state="yryr"/>
+        <phase duration="42" state="rGrG"/>
+        <phase duration="3"  state="ryry"/>
+    </tlLogic>
+
+    <junction id="bottom" type="priority" x="500.00" y="0.00" incLanes="center_to_bottom_0" intLanes=":bottom_0_0" shape="500.00,0.00 496.80,0.00 500.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="center" type="traffic_light" x="500.00" y="400.00" incLanes="top_to_center_0 right_to_center_0 bottom_to_center_0 left_to_center_0" intLanes=":center_0_0 :center_1_0 :center_2_0 :center_3_0" shape="496.80,407.20 503.20,407.20 503.64,404.98 504.20,404.20 504.98,403.64 505.98,403.31 507.20,403.20 507.20,396.80 504.98,396.36 504.20,395.80 503.64,395.02 503.31,394.02 503.20,392.80 496.80,392.80 496.36,395.02 495.80,395.80 495.02,396.36 494.02,396.69 492.80,396.80 492.80,403.20 495.02,403.64 495.80,404.20 496.36,404.98 496.69,405.98">
+        <request index="0" response="0000" foes="1010" cont="0"/>
+        <request index="1" response="0101" foes="0101" cont="0"/>
+        <request index="2" response="0000" foes="1010" cont="0"/>
+        <request index="3" response="0101" foes="0101" cont="0"/>
+    </junction>
+    <junction id="left" type="priority" x="0.00" y="400.00" incLanes="center_to_left_0" intLanes=":left_0_0" shape="0.00,400.00 0.00,403.20 0.00,400.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="right" type="priority" x="1000.00" y="400.00" incLanes="center_to_right_0" intLanes=":right_0_0" shape="1000.00,400.00 1000.00,396.80 1000.00,400.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="top" type="priority" x="500.00" y="800.00" incLanes="center_to_top_0" intLanes=":top_0_0" shape="500.00,800.00 503.20,800.00 500.00,800.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+
+    <connection from="bottom_to_center" to="center_to_top" fromLane="0" toLane="0" via=":center_2_0" tl="center" linkIndex="2" dir="s" state="O"/>
+    <connection from="center_to_bottom" to="bottom_to_center" fromLane="0" toLane="0" via=":bottom_0_0" dir="t" state="M"/>
+    <connection from="center_to_left" to="left_to_center" fromLane="0" toLane="0" via=":left_0_0" dir="t" state="M"/>
+    <connection from="center_to_right" to="right_to_center" fromLane="0" toLane="0" via=":right_0_0" dir="t" state="M"/>
+    <connection from="center_to_top" to="top_to_center" fromLane="0" toLane="0" via=":top_0_0" dir="t" state="M"/>
+    <connection from="left_to_center" to="center_to_right" fromLane="0" toLane="0" via=":center_3_0" tl="center" linkIndex="3" dir="s" state="o"/>
+    <connection from="right_to_center" to="center_to_left" fromLane="0" toLane="0" via=":center_1_0" tl="center" linkIndex="1" dir="s" state="o"/>
+    <connection from="top_to_center" to="center_to_bottom" fromLane="0" toLane="0" via=":center_0_0" tl="center" linkIndex="0" dir="s" state="O"/>
+
+    <connection from=":bottom_0" to="bottom_to_center" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":center_0" to="center_to_bottom" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":center_1" to="center_to_left" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":center_2" to="center_to_top" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":center_3" to="center_to_right" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":left_0" to="left_to_center" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":right_0" to="right_to_center" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":top_0" to="top_to_center" fromLane="0" toLane="0" dir="t" state="M"/>
+
+</net>

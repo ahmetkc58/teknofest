@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/connections_file.xsd">
+    <connection from="left_to_center" to="center_to_right"/>
+    <connection from="right_to_center" to="center_to_left"/>
+    <connection from="top_to_center" to="center_to_bottom"/>
+    <connection from="bottom_to_center" to="center_to_top"/>
+</connections>
